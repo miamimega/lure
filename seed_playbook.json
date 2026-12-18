@@ -269,6 +269,96 @@
         "Specific numbers and named segments beat superlatives every time",
         "Any specific-result testimonial needs a results-vary disclaimer to stay compliant"
       ]
+    },
+    "linkedin": {
+      "winners": [
+        {
+          "pattern": "Pain-first production failure in under 10 words, then explain the hidden handoff break",
+          "example": "Most AI workflows fail at the handoff."
+        },
+        {
+          "pattern": "Personal mistake or confession that creates a learning-in-public loop",
+          "example": "I think I have been measuring this wrong."
+        },
+        {
+          "pattern": "Contrarian operator correction against popular AI hype",
+          "example": "The agent is not the hard part."
+        },
+        {
+          "pattern": "Specific old-internet receipt used humbly as a warning, not a flex",
+          "example": "I saw this same mistake in email in 1999."
+        },
+        {
+          "pattern": "Build-in-public artifact framed as proof of a broader pain",
+          "example": "I built the thing because the demo kept dying."
+        },
+        {
+          "pattern": "Simple rule or finish-line frame people can reuse immediately",
+          "example": "A workflow is not done until the next person can use it."
+        },
+        {
+          "pattern": "Community-sourced lesson with a useful takeaway",
+          "example": "The best AI workflow I saw this week came from a comment thread."
+        },
+        {
+          "pattern": "Named system debt that marketers recognize but rarely admit",
+          "example": "Your automation is only as good as the exception path."
+        },
+        {
+          "pattern": "Carousel cover with a sharp negative truth and practical payoff",
+          "example": "AI logos are easy until CSS gets involved."
+        },
+        {
+          "pattern": "Question that invites peer operators to add their own examples",
+          "example": "What part of your workflow still needs a human babysitter?"
+        }
+      ],
+      "losers": [
+        {
+          "avoid": "external links in the post body, GitHub link in body, link dump first",
+          "why": "LinkedIn tends to suppress outbound-link posts and readers treat the link as the whole point"
+        },
+        {
+          "avoid": "generic AI hype such as game changer, revolutionary, unlock, unleash, 10x your productivity",
+          "why": "Reads like synthetic marketing content and blends into the feed"
+        },
+        {
+          "avoid": "engagement bait such as comment YES, agree?, thoughts?, repost if, like if",
+          "why": "Cheap engagement bait weakens trust and can be downranked"
+        },
+        {
+          "avoid": "great post, so true, this, nailed it",
+          "why": "Low-signal comment language does not pull profile views or replies"
+        },
+        {
+          "avoid": "free software as the lead hook",
+          "why": "The social object is the pain or operator lesson, not the giveaway"
+        },
+        {
+          "avoid": "hashtags stacked at the end",
+          "why": "Looks spammy and hashtags have minor distribution impact"
+        },
+        {
+          "avoid": "polished consultant prose, em dash, en dash, buzzword headline",
+          "why": "Stephen voice needs plain operator rhythm and no dash artifacts"
+        },
+        {
+          "avoid": "job postings, hiring posts, thin vendor pitches, direct competitor solicitations",
+          "why": "Poor comment targets for FullPercent audience-building"
+        }
+      ],
+      "houseRules": [
+        "Hook must be under 10 words and understandable before See more",
+        "No em dash or en dash. Use plain ASCII punctuation for drafts and comments",
+        "Write do not and can not in full for public copy",
+        "No external links in the post body. Put resources in first comment after posting if Stephen approves",
+        "Lead with pain, mistake, fight, receipt, or operator lesson before mentioning the software",
+        "End posts with a peer question that invites useful replies, not generic thoughts?",
+        "For comments, add a new layer: hidden failure mode, metric, tradeoff, or pointed question",
+        "Target commenters on high-traction posts in AI workflows, email deliverability, SMS compliance, RevOps, Clay, Smartlead, Instantly, HubSpot, and GoHighLevel",
+        "Score posts by real traction: comments and replies matter more than likes; early comments matter most",
+        "Use 0 to 3 hashtags max, usually zero or one clean category tag"
+      ]
     }
   }
 }
